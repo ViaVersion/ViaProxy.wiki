@@ -9,6 +9,31 @@ ViaProxy plugins have basic requirements to be loaded by ViaProxy:
 - The main class must extend `ViaProxyPlugin`
 If these requirements are met, ViaProxy will load the plugin.
 
+### Gradle project setup
+To start developing a ViaProxy plugin you need set up a java project. Here is an example gradle buildscript:
+```groovy
+plugins {
+    id "java-library"
+}
+
+base {
+    java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+    compileJava.options.encoding = "UTF-8"
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        name = "ViaVersion"
+        url = "https://repo.viaversion.com"
+    }
+}
+
+dependencies {
+    implementation "net.raphimc:ViaProxy:x.x.x" // Get latest version from releases
+}
+```
+
 ### `viaproxy.yml`
 The `viaproxy.yml` file is used to define the plugin's metadata. It must be in the root of the JAR file.\
 Here is an example of a `viaproxy.yml` file with all possible fields and their descriptions:
