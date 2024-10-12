@@ -1,4 +1,4 @@
-This is a list of ViaProxy plugins. If you want to add your plugin to this list, create a pull request.  
+This is a list of ViaProxy plugins. If you want to add your plugin to this list, create an issue with the plugin name, source and description.  
 
 ### Official plugins
 - [Geyser](https://github.com/GeyserMC/Geyser/tree/master/bootstrap/viaproxy): Geyser integration. Allows bedrock clients to join the proxy
