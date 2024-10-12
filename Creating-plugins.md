@@ -10,7 +10,7 @@ ViaProxy plugins have basic requirements to be loaded by ViaProxy:
 If these requirements are met, ViaProxy will load the plugin.
 
 ### Gradle project setup
-To start developing a ViaProxy plugin you need set up a java project. Here is an example gradle buildscript:
+To start developing a ViaProxy plugin you need set up a Java project. Here is an example gradle buildscript:
 ```groovy
 plugins {
     id "java-library"
