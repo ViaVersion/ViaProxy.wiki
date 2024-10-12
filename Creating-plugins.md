@@ -163,5 +163,5 @@ ListOption:
 Loading the config:
 ```java
 ConfigLoader<MyConfig> configLoader = new ConfigLoader<>(MyConfig.class);
-configLoader.loadStatic(ConfigProvider.file(new File(this.getDataFolder(), "config.yml")));
+configLoader.loadStatic(ConfigProvider.file(new File(myPlugin.getDataFolder(), "config.yml")));
 ```
