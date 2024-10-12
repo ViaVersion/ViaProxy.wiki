@@ -107,7 +107,7 @@ Check out the [ViaVersion repo](https://github.com/ViaVersion/ViaVersion) for mo
 Plugins can have their own config files. Modifying the proxy's config file is not supported.\
 ViaProxy uses [optconfig](https://github.com/Lenni0451/optconfig) for configuration files. It uses yaml files to store the configuration and supports comments (check out the readme for examples and more information).
 
-### Example
+### Quick example
 Config class:
 ```java
 @OptConfig //Required annotation
