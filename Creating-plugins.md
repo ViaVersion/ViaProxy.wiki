@@ -102,3 +102,41 @@ The `ViaProxy` class is the main class of ViaProxy and thus contains useful meth
 ### ViaVersion API
 ViaProxy uses ViaVersion for protocol translation, so the ViaVersion API can be used in plugins.\
 Check out the [ViaVersion repo](https://github.com/ViaVersion/ViaVersion) for more information.
+
+## Plugin configuration
+Plugins can have their own config files. Modifying the proxy's config file is not supported.\
+ViaProxy uses [optconfig](https://github.com/Lenni0451/optconfig) for configuration files. It uses yaml files to store the configuration and supports comments (check out the readme for examples and more information).
+
+### Example
+Config class:
+```java
+@OptConfig //Required annotation
+public class MyConfig {
+
+    @Option("StringOption") //The name of the option
+    @Description("Testing") //The description of the option 
+    public static String stringOption = "This is a test option"; //The default value of the option
+
+    @Option("ListOption")
+    @Description("More testing")
+    public static List<String> listOption = List.of("Entry 1", "Entry 2");
+
+}
+```
+
+Output yaml file:
+```yaml
+#Testing
+StringOption: "This is a test option"
+
+#More testing
+ListOption:
+ - "Entry 1"
+ - "Entry 2"
+```
+
+Loading the config:
+```java
+ConfigLoader<MyConfig> configLoader = new ConfigLoader<>(MyConfig.class);
+configLoader.loadStatic(ConfigProvider.file(new File("myconfig.yml")));
+```
