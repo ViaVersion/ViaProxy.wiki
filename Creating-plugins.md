@@ -32,6 +32,25 @@ repositories {
 dependencies {
     implementation "net.raphimc:ViaProxy:x.x.x" // Get latest version from releases
 }
+
+tasks.register("runViaProxy", JavaExec) {
+    dependsOn tasks.jar
+
+    mainClass = "net.raphimc.viaproxy.ViaProxy"
+    classpath sourceSets.main.compileClasspath
+
+    workingDir = file("run")
+
+    doFirst {
+        def pluginsDir = new File(workingDir, "plugins")
+        pluginsDir.mkdirs()
+        new File(pluginsDir, "${project.name}.jar").bytes = tasks.jar.archiveFile.get().asFile.bytes
+    }
+
+    doLast {
+        new File(workingDir, "plugins/${project.name}.jar").delete()
+    }
+}
 ```
 
 ### `viaproxy.yml`
