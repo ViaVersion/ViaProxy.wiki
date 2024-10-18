@@ -53,6 +53,12 @@ tasks.register("runViaProxy", JavaExec) {
 }
 ```
 
+#### Building
+To build your ViaProxy plugin you can run ``gradlew build``
+
+#### Testing
+To quickly test your ViaProxy plugin you can run ``gradlew runViaProxy``
+
 ### `viaproxy.yml`
 The `viaproxy.yml` file is used to define the plugin's metadata. It must be in the root of the JAR file.\
 Here is an example of a `viaproxy.yml` file with all possible fields and their descriptions:
