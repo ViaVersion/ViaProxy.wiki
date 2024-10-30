@@ -37,18 +37,19 @@ tasks.register("runViaProxy", JavaExec) {
     dependsOn tasks.jar
 
     mainClass = "net.raphimc.viaproxy.ViaProxy"
-    classpath sourceSets.main.compileClasspath
-
+    classpath = sourceSets.main.compileClasspath
     workingDir = file("run")
+    jvmArgs = ["-DskipUpdateCheck"]
 
     doFirst {
-        def pluginsDir = new File(workingDir, "plugins")
+        def pluginsDir = file("$workingDir/plugins")
         pluginsDir.mkdirs()
-        new File(pluginsDir, "${project.name}.jar").bytes = tasks.jar.archiveFile.get().asFile.bytes
+        file("$pluginsDir/${project.name}.jar").bytes = tasks.jar.archiveFile.get().asFile.bytes
     }
 
     doLast {
-        new File(workingDir, "plugins/${project.name}.jar").delete()
+        file("$workingDir/plugins/${project.name}.jar").delete()
+        file("$workingDir/logs").deleteDir()
     }
 }
 ```
