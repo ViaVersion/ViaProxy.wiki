@@ -5,6 +5,7 @@ This is a list of ViaProxy plugins. If you want to add your plugin to this list,
 - [ViaProxyWhitelist](https://github.com/ViaVersionAddons/ViaProxyWhitelist): Only allow specified players to join the proxy
 - [ViaProxyBeta2Release](https://github.com/ViaVersionAddons/ViaProxyBeta2Release): ViaProxy plugin which implements the Beta2Release proxy to allow the connection of beta client versions
 - [ViaProxyOpenAuthMod](https://github.com/ViaVersionAddons/ViaProxyOpenAuthMod): Allows clients to use the OpenAuthMod mod to authenticate with backend servers
+- [ViaProxyAuthHook](https://github.com/ViaVersionAddons/ViaProxyAuthHook): Minecraft Server modification to allow ViaProxy clients to join online mode servers
 - [ViaSnapshot](https://github.com/ViaVersionAddons/ViaSnapshot): Allows you to join servers from snapshot clients. Currently only supports 15w31a
 - [ViaProxySpark](https://github.com/ViaVersionAddons/ViaProxySpark): Spark profiler integration
 - [ViaProxyRakNetProviders](https://github.com/ViaVersionAddons/ViaProxyRakNetProviders): ViaProxy plugin which adds multiple alternative RakNet backends. Mostly used for testing
