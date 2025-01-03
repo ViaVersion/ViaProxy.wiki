@@ -11,7 +11,7 @@ This is a list of ViaProxy plugins. If you want to add your plugin to this list,
 - [ViaProxyRakNetProviders](https://github.com/ViaVersionAddons/ViaProxyRakNetProviders): ViaProxy plugin which adds multiple alternative RakNet backends. Mostly used for testing
 - [NoLocalConnections](https://github.com/ViaVersionAddons/NoLocalConnections): ViaProxy plugin denying connections to local servers. Useful for public ViaProxy instances
 - [ViaProxyMultiLaunch](https://github.com/ViaVersionAddons/ViaProxyMultiLaunch): Launch another jar file in combination with ViaProxy
-- [MiniConnect](https://github.com/ViaVersionAddons/MiniConnect): A miniature recreation of the old ViaProxyConnect server as a ViaProxy plugin
+- [MiniConnect](https://github.com/ViaVersionAddons/MiniConnect): Allow players to use your ViaProxy instance to connect to other servers with an ingame UI
 
 ### Community plugins
 - [ayunViaProxyLegacyIcon](https://github.com/ayunami2000/ayunViaProxyLegacyIcon): Add server icon for newer clients when the backend server is too old to offer one
