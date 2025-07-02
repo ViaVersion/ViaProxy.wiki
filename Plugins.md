@@ -14,4 +14,5 @@ This is a list of ViaProxy plugins. If you want to add your plugin to this list,
 - [MiniConnect](https://github.com/ViaVersionAddons/MiniConnect): Allow players to use your ViaProxy instance to connect to other servers with an ingame GUI
 
 ### Community plugins
+- [ViaProxyPassthrough](https://github.com/HowardZHY/ViaProxyPassthrough): ViaProxy plugin that allows configured modern client version to be passed through
 - [ayunViaProxyLegacyIcon](https://github.com/ayunami2000/ayunViaProxyLegacyIcon): Add server icon for newer clients when the backend server is too old to offer one
