@@ -15,4 +15,5 @@ This is a list of ViaProxy plugins. If you want to add your plugin to this list,
 
 ### Community plugins
 - [ViaProxyPassthrough](https://github.com/HowardZHY/ViaProxyPassthrough): ViaProxy plugin that allows configured modern client version to be passed through
+- [LANBroadcaster](https://github.com/4drian3d/LANBroadcaster): LANBroadcaster allows ViaProxy to be broadcasted over the local area network and appear in the LAN server list without actually adding it
 - [ayunViaProxyLegacyIcon](https://github.com/ayunami2000/ayunViaProxyLegacyIcon): Add server icon for newer clients when the backend server is too old to offer one
