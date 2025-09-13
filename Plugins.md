@@ -1,7 +1,7 @@
 This is a list of ViaProxy plugins. If you want to add your plugin to this list, create an issue with the plugin name, source and description.  
 
 ### Official plugins
-- [Geyser](https://github.com/GeyserMC/Geyser/tree/master/bootstrap/viaproxy): Geyser integration. Allows bedrock clients to join the proxy
+- [Geyser](https://geysermc.org): Allows Minecraft Bedrock Edition clients to join ViaProxy (And thus any server version ViaProxy supports)
 - [ViaProxyWhitelist](https://github.com/ViaVersionAddons/ViaProxyWhitelist): Only allow specified players to join the proxy
 - [ViaProxyBeta2Release](https://github.com/ViaVersionAddons/ViaProxyBeta2Release): ViaProxy plugin which implements the Beta2Release proxy to allow the connection of beta client versions
 - [ViaProxyOpenAuthMod](https://github.com/ViaVersionAddons/ViaProxyOpenAuthMod): Allows clients to use the OpenAuthMod mod to authenticate with backend servers
