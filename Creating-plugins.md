@@ -30,7 +30,9 @@ repositories {
 }
 
 dependencies {
-    implementation "net.raphimc:ViaProxy:x.x.x" // Get latest version from releases
+    implementation("net.raphimc:ViaProxy:x.x.x") { // Get latest version from releases
+        transitive = false
+    }
 }
 
 tasks.register("runViaProxy", JavaExec) {
